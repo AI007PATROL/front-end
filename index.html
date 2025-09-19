@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Auto Message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>WhatsApp Auto Message</h1>
+  
+  <button id="startService">Start Service</button>
+  <div id="qr"></div>
+
+  <div id="msgForm" style="display:none;">
+    <h3>Send Message</h3>
+    <textarea id="message" placeholder="Enter your message"></textarea><br>
+    <input id="numbers" placeholder="Enter numbers separated by comma" /><br>
+    <button id="sendMsg">Send</button>
+    <button id="endService">End Service</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
