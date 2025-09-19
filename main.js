@@ -1,4 +1,4 @@
-const API_URL = "https://your-backend.up.railway.app"; // 🔹 change after Railway deploy
+const API_URL = "https://web-production-8a50e.up.railway.app/"; // 🔹 change after Railway deploy
 
 document.getElementById("startService").onclick = async () => {
   const res = await fetch(`${API_URL}/start`);
